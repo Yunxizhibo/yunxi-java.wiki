@@ -1,5 +1,5 @@
 **接入方法**
-在  [连接](http://b.test.yunxi.tv/user/key) 获取对应的 AccessKey SecretKey 信息
+在 [连接](http://b.test.yunxi.tv/user/key) 获取对应的 AccessKey SecretKey 信息
 YunxiApi.register(AccessKey, SecretKey);
 
 **获取活动列表**
